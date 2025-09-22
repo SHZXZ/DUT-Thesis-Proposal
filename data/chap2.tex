@@ -1,0 +1,45 @@
+\bichapter{关于图表的说明}{Notes on Figures and Tables}
+\label{chap:figtab}
+
+在本章中，我们将介绍如何在论文中正确使用图表，以确保信息的清晰传达和专业的排版效果。
+
+\bisubsection{单张图片}{English Subsection Title}
+\label{subsec:singel}
+
+
+使用snippets，bifig，按下TAB键即可插入一个图表模板。注意这是单图
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/加噪香草.png}
+\bicaption{这是我家的小猫咪，她真的很可爱}{yingwen wo bu hui zhe shi wo zi ji bian de}
+\label{fig:记得给一个标签}
+\end{figure}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/去噪香草.png}
+\bicaption{这是由香草通过扩散模型生成的小香草}{hai shi ting xiang de}
+\label{fig:小香草}
+\end{figure}
+
+\bisubsection{多张图片}{English Subsection Title}
+\label{subsec:multiple}
+
+使用snippets，bifig3，按下TAB键即可插入一个三图模板。
+注意这是三图，你当然可以删除一行，变成双图。
+
+\begin{figure}[htbp]
+\centering
+\subcaptionbox{我的香草—加噪版\label{fig:label1}}
+    {\includegraphics[width=0.3\textwidth]{figures/加噪香草.png}}
+\subcaptionbox{我的小香草-去噪版\label{fig:label2}}
+    {\includegraphics[width=0.3\textwidth]{figures/去噪香草.png}}
+\bicaption{双图示意图}{Main Figure English Caption}
+\label{fig:main_label}
+\end{figure}
+
+注意eps格式已过时，建议直接用PDF, PNG, JPG等格式。
+
+

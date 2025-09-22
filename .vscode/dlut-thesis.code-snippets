@@ -1,0 +1,532 @@
+{
+  "DLUT Thesis Info Setup": {
+    "prefix": "dlutinfo",
+    "body": [
+      "% 论文信息设置",
+      "\\title{${1:中文论文标题}}{${2:English Thesis Title}}",
+      "\\author{${3:作者姓名}}{${4:Author Name}}",
+      "\\authorid{${5:学号}}",
+      "\\advisor{${6:导师姓名}}{${7:Advisor Name}}",
+      "\\major{${8:专业名称}}{${9:Major Name}}",
+      "\\defenddate{${10:\\today}}"
+    ],
+    "description": "设置DLUT论文基本信息"
+  },
+  
+  "DLUT Bilingual Chapter": {
+    "prefix": "bichap",
+    "body": [
+      "\\bichapter{${1:中文章节标题}}{${2:English Chapter Title}}",
+      "\\label{chap:${3:label}}",
+      "",
+      "$0"
+    ],
+    "description": "插入双语章节"
+  },
+  
+  "DLUT Bilingual Section": {
+    "prefix": "bisec",
+    "body": [
+      "\\bisection{${1:中文节标题}}{${2:English Section Title}}",
+      "\\label{sec:${3:label}}",
+      "",
+      "$0"
+    ],
+    "description": "插入双语节"
+  },
+  
+  "DLUT Bilingual Subsection": {
+    "prefix": "bisubsec",
+    "body": [
+      "\\bisubsection{${1:中文小节标题}}{${2:English Subsection Title}}",
+      "\\label{subsec:${3:label}}",
+      "",
+      "$0"
+    ],
+    "description": "插入双语小节"
+  },
+  
+  "DLUT Bilingual Figure": {
+    "prefix": "bifig",
+    "body": [
+      "\\begin{figure}[htbp]",
+      "\\centering",
+      "\\includegraphics[width=${1:0.8}\\textwidth]{figures/${2:filename}}",
+      "\\bicaption{${3:中文图片标题}}{${4:English Figure Caption}}",
+      "\\label{fig:${5:label}}",
+      "\\end{figure}"
+    ],
+    "description": "插入双语图片"
+  },
+  
+  "DLUT Bilingual Table": {
+    "prefix": "bitab",
+    "body": [
+      "\\begin{table}[htbp]",
+      "\\centering",
+      "\\bicaption{${1:中文表格标题}}{${2:English Table Caption}}",
+      "\\begin{tabular}{${3:c|c|c}}",
+      "\\toprule",
+      "${4:列标题1} & ${5:列标题2} & ${6:列标题3} \\\\",
+      "\\midrule",
+      "${7:数据1} & ${8:数据2} & ${9:数据3} \\\\",
+      "\\bottomrule",
+      "\\end{tabular}",
+      "\\label{tab:${10:label}}",
+      "\\end{table}"
+    ],
+    "description": "插入双语表格"
+  },
+  
+  "DLUT Subfigure": {
+    "prefix": "bisubfig",
+    "body": [
+      "\\begin{figure}[htbp]",
+      "\\centering",
+      "\\subcaptionbox{${1:子图1中文标题}\\label{fig:${2:label1}}}",
+      "    {\\includegraphics[width=${3:0.45}\\textwidth]{figures/${4:filename1}}}",
+      "\\subcaptionbox{${5:子图2中文标题}\\label{fig:${6:label2}}}",
+      "    {\\includegraphics[width=${7:0.45}\\textwidth]{figures/${8:filename2}}}",
+      "\\bicaption{${9:主图中文标题}}{${10:Main Figure English Caption}}",
+      "\\label{fig:${11:main_label}}",
+      "\\end{figure}"
+    ],
+    "description": "插入双语子图"
+  },
+  
+  "DLUT Abstract Environment": {
+    "prefix": "biabs",
+    "body": [
+      "\\begin{abstract}",
+      "${1:中文摘要内容}",
+      "",
+      "\\keywords{${2:关键词1; 关键词2; 关键词3}}",
+      "\\end{abstract}",
+      "",
+      "\\begin{englishabstract}",
+      "${3:English abstract content}",
+      "",
+      "\\englishkeywords{${4:keyword1; keyword2; keyword3}}",
+      "\\end{englishabstract}"
+    ],
+    "description": "插入中英文摘要环境"
+  },
+  
+  "DLUT Denotation Environment": {
+    "prefix": "denot",
+    "body": [
+      "\\begin{denotation}",
+      "\\begin{description}",
+      "    \\item[${1:符号}] ${2:符号说明}",
+      "    \\item[${3:符号}] ${4:符号说明}",
+      "\\end{description}",
+      "\\end{denotation}"
+    ],
+    "description": "插入符号说明环境"
+  },
+  
+  "DLUT Algorithm Environment": {
+    "prefix": "bialgo",
+    "body": [
+      "\\begin{algorithm}[htbp]",
+      "\\caption{${1:算法标题}}",
+      "\\label{alg:${2:label}}",
+      "\\begin{algorithmic}[1]",
+      "\\Require ${3:输入参数}",
+      "\\Ensure ${4:输出结果}",
+      "\\State ${5:算法步骤}",
+      "\\end{algorithmic}",
+      "\\end{algorithm}"
+    ],
+    "description": "插入算法环境"
+  },
+  
+  "DLUT Theorem": {
+    "prefix": "bithm",
+    "body": [
+      "\\begin{thm}[${1:定理名称}]",
+      "\\label{thm:${2:label}}",
+      "${3:定理内容}",
+      "\\end{thm}",
+      "",
+      "\\begin{proof}",
+      "${4:证明过程}",
+      "\\end{proof}"
+    ],
+    "description": "插入定理和证明"
+  },
+  
+  "DLUT Definition": {
+    "prefix": "bidef",
+    "body": [
+      "\\begin{defn}[${1:定义名称}]",
+      "\\label{def:${2:label}}",
+      "${3:定义内容}",
+      "\\end{defn}"
+    ],
+    "description": "插入定义环境"
+  },
+  
+  "DLUT Example": {
+    "prefix": "biex",
+    "body": [
+      "\\begin{exmp}[${1:例子标题}]",
+      "\\label{ex:${2:label}}",
+      "${3:例子内容}",
+      "\\end{exmp}"
+    ],
+    "description": "插入例子环境"
+  },
+  
+  "DLUT Achievements Environment": {
+    "prefix": "biach",
+    "body": [
+      "\\begin{achievements}",
+      "\\begin{enumerate}",
+      "    \\item ${1:科研成果1}",
+      "    \\item ${2:科研成果2}",
+      "\\end{enumerate}",
+      "\\end{achievements}"
+    ],
+    "description": "插入科研成果环境"
+  },
+  
+  "DLUT Acknowledgements": {
+    "prefix": "biack",
+    "body": [
+      "\\begin{acknowledgements}",
+      "${1:致谢内容}",
+      "\\end{acknowledgements}"
+    ],
+    "description": "插入致谢环境"
+  },
+  
+  "DLUT Font Commands": {
+    "prefix": "bifont",
+    "body": [
+      "\\songti{${1:宋体文字}}",
+      "\\heiti{${2:黑体文字}}",
+      "\\kaishu{${3:楷书文字}}",
+      "\\fangsong{${4:仿宋文字}}"
+    ],
+    "description": "插入中文字体命令"
+  },
+  
+  "DLUT Make TOC": {
+    "prefix": "bitoc",
+    "body": [
+      "\\mktoc",
+      "\\mktoe",
+      "",
+      "\\listoffigures",
+      "\\addcontentsline{toc}{chapter}{图目录}",
+      "\\listoftables",
+      "\\addcontentsline{toc}{chapter}{表目录}"
+    ],
+    "description": "生成目录和图表目录"
+  },
+  
+  "DLUT Math Commands": {
+    "prefix": "bimath",
+    "body": [
+      "\\me^{${1:指数}}  % 自然数e",
+      "\\mi  % 虚数单位i",
+      "\\mj  % 虚数单位j",
+      "\\dif${2:变量}  % 微分符号"
+    ],
+    "description": "插入DLUT数学命令"
+  },
+  
+  "DLUT Equation with Number": {
+    "prefix": "bieq",
+    "body": [
+      "\\begin{equation}",
+      "\\label{eq:${1:label}}",
+      "${2:方程内容}",
+      "\\end{equation}"
+    ],
+    "description": "插入带编号的方程"
+  },
+  
+  "DLUT Equation Split": {
+    "prefix": "bieqs",
+    "body": [
+      "\\begin{equation}",
+      "\\begin{split}",
+      "${1:方程第一行} \\\\",
+      "&= ${2:方程第二行} \\\\",
+      "&= ${3:方程第三行}",
+      "\\end{split}",
+      "\\label{eq:${4:label}}",
+      "\\end{equation}"
+    ],
+    "description": "插入多行分割方程"
+  },
+  
+  "DLUT Citation": {
+    "prefix": "bicite",
+    "body": [
+      "\\cite{${1:reference_key}}"
+    ],
+    "description": "插入参考文献引用"
+  },
+  
+  "DLUT References": {
+    "prefix": "biref",
+    "body": [
+      "图~\\ref{fig:${1:figure_label}}",
+      "表~\\ref{tab:${2:table_label}}",
+      "公式~(\\ref{eq:${3:equation_label}})",
+      "第~\\ref{chap:${4:chapter_label}}~章"
+    ],
+    "description": "插入各种类型的引用"
+  },
+  
+  "DLUT Matrix Environment": {
+    "prefix": "bimat",
+    "body": [
+      "\\begin{equation}",
+      "\\mathbf{${1:A}} = \\begin{bmatrix}",
+      "${2:a_{11}} & ${3:a_{12}} & ${4:\\cdots} & ${5:a_{1n}} \\\\",
+      "${6:a_{21}} & ${7:a_{22}} & ${8:\\cdots} & ${9:a_{2n}} \\\\",
+      "${10:\\vdots} & ${11:\\vdots} & ${12:\\ddots} & ${13:\\vdots} \\\\",
+      "${14:a_{m1}} & ${15:a_{m2}} & ${16:\\cdots} & ${17:a_{mn}}",
+      "\\end{bmatrix}",
+      "\\label{eq:${18:label}}",
+      "\\end{equation}"
+    ],
+    "description": "插入矩阵环境"
+  },
+  
+  "DLUT Code Listing": {
+    "prefix": "bicode",
+    "body": [
+      "\\begin{lstlisting}[language=${1:Python}, caption={${2:代码标题}}, label={lst:${3:label}}]",
+      "${4:代码内容}",
+      "\\end{lstlisting}"
+    ],
+    "description": "插入代码清单"
+  },
+  
+  "DLUT Inline Code": {
+    "prefix": "bincode",
+    "body": [
+      "\\lstinline|${1:代码}|"
+    ],
+    "description": "插入行内代码"
+  },
+  
+  "DLUT Appendix": {
+    "prefix": "biapp",
+    "body": [
+      "\\biappendix{${1:中文附录标题}}{${2:English Appendix Title}}",
+      "\\label{app:${3:label}}",
+      "",
+      "$0"
+    ],
+    "description": "插入双语附录"
+  },
+  
+  "DLUT Theorem Ref": {
+    "prefix": "bithmref",
+    "body": [
+      "定理~\\ref{thm:${1:label}}"
+    ],
+    "description": "插入定理引用"
+  },
+  
+  "DLUT Definition Ref": {
+    "prefix": "bidefref",
+    "body": [
+      "定义~\\ref{def:${1:label}}"
+    ],
+    "description": "插入定义引用"
+  },
+  
+  "DLUT Algorithm Ref": {
+    "prefix": "bialgoref",
+    "body": [
+      "算法~\\ref{alg:${1:label}}"
+    ],
+    "description": "插入算法引用"
+  },
+  
+  "DLUT Code Ref": {
+    "prefix": "bicoderef",
+    "body": [
+      "代码清单~\\ref{lst:${1:label}}"
+    ],
+    "description": "插入代码清单引用"
+  },
+  
+  "DLUT Footnote": {
+    "prefix": "bifn",
+    "body": [
+      "\\footnote{${1:脚注内容}}"
+    ],
+    "description": "插入脚注"
+  },
+  
+  "DLUT URL": {
+    "prefix": "biurl",
+    "body": [
+      "\\url{${1:网址}}"
+    ],
+    "description": "插入网址"
+  },
+  
+  "DLUT Quote": {
+    "prefix": "biquote",
+    "body": [
+      "\\begin{quote}",
+      "${1:引用内容}",
+      "\\end{quote}"
+    ],
+    "description": "插入引用块"
+  },
+  
+  "DLUT Emphasis": {
+    "prefix": "biem",
+    "body": [
+      "\\emph{${1:强调文本}}"
+    ],
+    "description": "插入强调文本"
+  },
+  
+  "DLUT Bold Text": {
+    "prefix": "bibf",
+    "body": [
+      "\\textbf{${1:粗体文本}}"
+    ],
+    "description": "插入粗体文本"
+  },
+  
+  "DLUT Italic Text": {
+    "prefix": "biit",
+    "body": [
+      "\\textit{${1:斜体文本}}"
+    ],
+    "description": "插入斜体文本"
+  },
+  
+  "DLUT Underline": {
+    "prefix": "biul",
+    "body": [
+      "\\underline{${1:下划线文本}}"
+    ],
+    "description": "插入下划线文本"
+  },
+  
+  "DLUT Math Inline": {
+    "prefix": "bim",
+    "body": [
+      "\\$${1:数学公式}\\$"
+    ],
+    "description": "插入行内数学公式"
+  },
+  
+  "DLUT Math Display": {
+    "prefix": "bimd",
+    "body": [
+      "\\[",
+      "${1:数学公式}",
+      "\\]"
+    ],
+    "description": "插入显示数学公式"
+  },
+  
+  "DLUT Align Environment": {
+    "prefix": "bialign",
+    "body": [
+      "\\begin{align}",
+      "${1:公式1} &= ${2:表达式1} \\label{eq:${3:label1}} \\\\",
+      "${4:公式2} &= ${5:表达式2} \\label{eq:${6:label2}}",
+      "\\end{align}"
+    ],
+    "description": "插入对齐方程组"
+  },
+  
+  "DLUT Cases Environment": {
+    "prefix": "bicases",
+    "body": [
+      "\\begin{equation}",
+      "${1:函数名} = \\begin{cases}",
+      "${2:表达式1}, & \\text{if } ${3:条件1} \\\\",
+      "${4:表达式2}, & \\text{if } ${5:条件2} \\\\",
+      "${6:表达式3}, & \\text{otherwise}",
+      "\\end{cases}",
+      "\\label{eq:${7:label}}",
+      "\\end{equation}"
+    ],
+    "description": "插入分情况函数"
+  },
+  
+  "DLUT Notation": {
+    "prefix": "binot",
+    "body": [
+      "\\notation{${1:符号}}{${2:含义说明}}"
+    ],
+    "description": "插入符号说明"
+  },
+  
+  "DLUT Three Column Figure": {
+    "prefix": "bifig3",
+    "body": [
+      "\\begin{figure}[htbp]",
+      "\\centering",
+      "\\subcaptionbox{${1:子图1标题}\\label{fig:${2:label1}}}",
+      "    {\\includegraphics[width=${3:0.3}\\textwidth]{figures/${4:filename1}}}",
+      "\\subcaptionbox{${5:子图2标题}\\label{fig:${6:label2}}}",
+      "    {\\includegraphics[width=${7:0.3}\\textwidth]{figures/${8:filename2}}}",
+      "\\subcaptionbox{${9:子图3标题}\\label{fig:${10:label3}}}",
+      "    {\\includegraphics[width=${11:0.3}\\textwidth]{figures/${12:filename3}}}",
+      "\\bicaption{${13:主图中文标题}}{${14:Main Figure English Caption}}",
+      "\\label{fig:${15:main_label}}",
+      "\\end{figure}"
+    ],
+    "description": "插入三栏子图"
+  },
+  
+  "DLUT Wide Table": {
+    "prefix": "biwtab",
+    "body": [
+      "\\begin{table*}[htbp]",
+      "\\centering",
+      "\\bicaption{${1:中文表格标题}}{${2:English Table Caption}}",
+      "\\begin{tabular}{${3:c|c|c|c|c}}",
+      "\\toprule",
+      "${4:列标题1} & ${5:列标题2} & ${6:列标题3} & ${7:列标题4} & ${8:列标题5} \\\\",
+      "\\midrule",
+      "${9:数据1} & ${10:数据2} & ${11:数据3} & ${12:数据4} & ${13:数据5} \\\\",
+      "\\bottomrule",
+      "\\end{tabular}",
+      "\\label{tab:${14:label}}",
+      "\\end{table*}"
+    ],
+    "description": "插入跨列宽表格"
+  },
+  
+  "DLUT Todo Note": {
+    "prefix": "bitodo",
+    "body": [
+      "\\textcolor{red}{\\textbf{TODO: ${1:待办事项}}}"
+    ],
+    "description": "插入TODO标记"
+  },
+  
+  "DLUT Fix Note": {
+    "prefix": "bifix",
+    "body": [
+      "\\textcolor{blue}{\\textbf{FIXME: ${1:需要修复的问题}}}"
+    ],
+    "description": "插入FIXME标记"
+  },
+  
+  "DLUT Note": {
+    "prefix": "binote",
+    "body": [
+      "\\textcolor{green}{\\textbf{NOTE: ${1:备注信息}}}"
+    ],
+    "description": "插入NOTE标记"
+  }
+}

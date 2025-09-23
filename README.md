@@ -10,7 +10,7 @@
 
 ![小香草](./xc.png)
 
-
+更多示例请查看本仓库的main.pdf文件
 # 修改说明
 
 原项目是大工的硕士毕业论文模版，但身为一个研究生，我们还有开题和中期。
@@ -39,3 +39,10 @@
 见[Snippets使用说明](./README-Snippets.md)
 
 
+## 写在最后
+
+如果该项目节省了您宝贵的时间
+请点一个star吧！⭐
+或者buy me a coffee ☕
+
+![buy me a coffee](./coffee.jpg)
